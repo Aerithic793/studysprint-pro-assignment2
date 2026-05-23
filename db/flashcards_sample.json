@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@studysprint.local",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "name": "Demo Student",
+      "email": "student@studysprint.local",
+      "role": "student",
+      "active": true
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What does CRUD stand for?",
+      "answer": "Create, Read, Update, and Delete.",
+      "category": "Web Basics",
+      "mastered": false
+    },
+    {
+      "question": "Why is a single-page app useful for this assignment?",
+      "answer": "It keeps interactions on one page and updates data dynamically without full page reloads.",
+      "category": "Frontend",
+      "mastered": false
+    },
+    {
+      "question": "What SQL command adds a new record?",
+      "answer": "INSERT INTO table_name (...) VALUES (...);",
+      "category": "Database",
+      "mastered": false
+    },
+    {
+      "question": "Which CSS layout is useful for responsive dashboards?",
+      "answer": "CSS Grid is ideal for two-dimensional layouts that need rows and columns.",
+      "category": "CSS",
+      "mastered": false
+    },
+    {
+      "question": "What does fetch() return before the response body is read?",
+      "answer": "It returns a Promise that resolves to a Response object.",
+      "category": "JavaScript",
+      "mastered": false
+    },
+    {
+      "question": "When should a flashcard be marked mastered?",
+      "answer": "When you can recall the answer quickly and accurately without hesitation.",
+      "category": "Study Skills",
+      "mastered": true
+    }
+  ],
+  "view_history": [
+    {
+      "user_email": "student@studysprint.local",
+      "flashcard_question": "What does CRUD stand for?",
+      "action": "created"
+    },
+    {
+      "user_email": "student@studysprint.local",
+      "flashcard_question": "When should a flashcard be marked mastered?",
+      "action": "mastered"
+    }
+  ]
+}
